@@ -12,25 +12,52 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+1. First we create a NEW SKETCH for the specific design. After that 
+change the part design in DOCUMENT SETTINGS  to hybrid design. 
 
-### STEP-2:
-Select sketch option and choose create sketch
+2. Then also change the units in the DOCUMENT SETTINGS to mm,g
+and set it as default.
+<img width="292" height="122" alt="image" src="https://github.com/user-attachments/assets/a3405a4f-5412-48bc-8935-fdf95f8c12f8" />
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+3. Then, create a NEW sketch on the TOP VIEW. Then create a two
+point RECTANGLE in a CREATE box of length and breadth of 
+30mm.After that use the EXTRUDE option in the MODIFY option. 
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+4. Then,IN EXTRUDE box change the operation from NEW BODY to 
+NEW COMPONENT and EXTRUDE the RECTANGLE of 4mm.
+<img width="837" height="210" alt="Screenshot 2026-12-11 085249" src="https://github.com/user-attachments/assets/d64e16d5-0d94-4117-980f-43317e623dec" />
+5. Then, Create a small RECTANGLE  of 2mm of length and breadth at 
+every corner of the extruded RECTANGLE. After that, use the 
+EXTRUDE option.
+
+6. In the EXTRUDE  box, change  the operation from NEW BODY to 
+JOIN and EXTRUDE the small RECTANGLES into 2mm(like -2mm)Creating a small hole. 
+
+7. After that hide the first component created in the SKETCHES option.
+
+8. Then create a NEW SKETCH at the FRONT VIEW. Then create a two
+point RECTANGLE of length 30mm and breadth 2mm. 
+
+9. Then, in the EXTRUDE box change the operation from NEW BODY to 
+NEW COMPONENT and EXTRUDE  it to the size of 2mm and  after 
+that right click on the component 2 in the sketch and click copy option.
+
+10. Then make three copies of the component 2 using the copy and 
+paste option. 
+
+11.   After that, we have to assemble the components into one sketch. 
+For that, we have to use  JOINT in the ASSEMBLE option.
+
+12. Using the JOINT option, join COMPONENT 2,3 and 4 to the 
+COMPONENT 1 where we created a hole like rectangle. At that point, 
+join the created components using the JOINT OPTION. 
+
+13. After that, click FINISH SKETCH switch to the DRAWING MODE to 
+plot the sketch in ISO Standard.
+
+14. In the DRAWING MODE, we see the APPEARANCE table where we 
+STYLE to solid objects.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
